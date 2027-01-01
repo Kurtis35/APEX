@@ -127,3 +127,13 @@
  *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
  .reveal{opacity:1;transform:none}
 }
+
+/* Division-specific art direction */
+body[data-division="systems"] .page-hero{background:radial-gradient(ellipse at 82% 48%,#243b42 0,transparent 44%),#080d10}
+body[data-division="systems"] .page-hero:before{border-color:#9fe7db55;box-shadow:0 0 65px #9fe7db12}
+body[data-division="apparel"] .page-hero{background:radial-gradient(ellipse at 78% 50%,#4a4038 0,transparent 43%),#151310}
+body[data-division="apparel"] .page-hero h1 em{color:#e8c9a4}
+body[data-division="apparel"] .page-hero:before{border-color:#e8c9a455;transform:rotate(-12deg)}
+body[data-division="business"] .page-hero{background:radial-gradient(ellipse at 78% 50%,#333d35 0,transparent 43%),#101411}
+body[data-division="business"] .page-hero h1 em{color:#c8d5bd}
+body[data-division="business"] .page-hero:before{border-color:#c8d5bd55}
