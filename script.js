@@ -24,7 +24,7 @@
   form?.addEventListener('submit',async e=>{
     e.preventDefault();const feedback=form.querySelector('.form-feedback');const submit=form.querySelector('[type="submit"]');const data=new FormData(form);
     const name=String(data.get('name')||'').trim();const email=String(data.get('email')||'').trim();const message=String(data.get('message')||'').trim();
-    if(!name||!/^\\S+@\\S+\\.\\S+$/.test(email)||!message){feedback.textContent='Please provide your name, a valid email address and a short project brief.';feedback.className='form-feedback error';return}
+    if(!name||!/^\S+@\S+\.\S+$/.test(email)||!message){feedback.textContent='Please provide your name, a valid email address and a short project brief.';feedback.className='form-feedback error';return}
     const endpoint=window.APEX_CONFIG?.enquiryEndpoint?.trim();
     if(!endpoint){feedback.textContent='Your brief is ready, but secure online submission has not been connected yet. No information has been sent or stored. Please use the confirmed APEX contact channel.';feedback.className='form-feedback error';return}
     submit.disabled=true;submit.textContent='Sending…';
