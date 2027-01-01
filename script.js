@@ -1,4 +1,6 @@
 (() => {
+  const page=location.pathname.split('/').pop()||'index.html';
+  document.body.dataset.division=page==='apparel.html'?'apparel':page==='business-clothing.html'?'business':page==='growth-systems.html'?'systems':'house';
   const menuButton=document.querySelector('.menu-button');
   const nav=document.querySelector('.main-nav');
   const header=document.querySelector('.site-header');
