@@ -1,18 +1,25 @@
 # W.O.S APEX — Built to Elevate
 
-A clean, responsive, static brand website for the W.O.S APEX house: Growth Systems, APEX Apparel and APEX Business Clothing.
+A responsive, multi-page brand website for the W.O.S APEX house.
 
-## Run locally
-Open `index.html` in a browser. No build tools or paid services required.
+## Pages
+- `index.html` — brand house and division overview
+- `growth-systems.html` — digital foundations and business systems
+- `apparel.html` — APEX Apparel direction and enquiries
+- `business-clothing.html` — branded team clothing and workwear enquiries
+- `about.html` — story, principles and approach
+- `contact.html` — enquiry brief
 
-## Before launch
-- Add the confirmed business email to `config.js` as `contactEmail`.
-- Replace the editorial stock photography with approved brand/product photography.
-- Add official social links, business address and final legal/business details once confirmed.
-- Apparel imagery is illustrative only; no products, prices, stock or checkout are represented as live.
+## Deploy
+The site is static HTML/CSS/JavaScript and deploys directly from the repository root on Vercel. Pushes to `main` trigger the linked Vercel production deployment.
 
-## Free hosting
-This repository includes a GitHub Pages workflow. In GitHub, open **Settings → Pages**, set the build/deployment source to **GitHub Actions** if it is not already selected. Pushes to `main` will publish the static site. Expected URL: https://kurtis35.github.io/APEX/ (available after the workflow succeeds and Pages is enabled).
+## Before accepting enquiries
+Set the verified official APEX email in `config.js`:
+`window.APEX_CONFIG={contactEmail:"your-confirmed-address"};`
+The enquiry form validates the brief in the browser and opens a prefilled email draft. It does not store submissions or send them to a server.
 
-## Contact form
-The enquiry form opens the visitor's email application once `contactEmail` is configured. It does not send data to a server or store personal information.
+## Launch checklist
+- Replace illustrative remote photography with approved brand and product photography.
+- Configure the official contact inbox and verify form handoff.
+- Add confirmed social links, business details and legal pages.
+- Connect a real catalogue, inventory and checkout before advertising products as available.
