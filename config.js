@@ -1,2 +1,2 @@
-// Add the official business email before launch. Leave blank until confirmed.
-window.APEX_CONFIG = { contactEmail: "" };
+// Set this to the verified official APEX enquiries email before launch.
+window.APEX_CONFIG={contactEmail:""};
